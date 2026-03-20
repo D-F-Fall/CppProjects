@@ -1,0 +1,7 @@
+/home/dipam/projects/sorting/build/CMakeFiles/sorting.dir
+/home/dipam/projects/sorting/build/CMakeFiles/edit_cache.dir
+/home/dipam/projects/sorting/build/CMakeFiles/rebuild_cache.dir
+/home/dipam/projects/sorting/build/CMakeFiles/list_install_components.dir
+/home/dipam/projects/sorting/build/CMakeFiles/install.dir
+/home/dipam/projects/sorting/build/CMakeFiles/install/local.dir
+/home/dipam/projects/sorting/build/CMakeFiles/install/strip.dir

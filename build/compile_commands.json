@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/dipam/projects/sorting/build",
+  "command": "/run/current-system/sw/bin/cc   -g -o CMakeFiles/sorting.dir/main.c.o -c /home/dipam/projects/sorting/main.c",
+  "file": "/home/dipam/projects/sorting/main.c",
+  "output": "CMakeFiles/sorting.dir/main.c.o"
+}
+]
